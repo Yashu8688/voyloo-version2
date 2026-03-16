@@ -1,0 +1,113 @@
+.notifications-container {
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.notifications-content {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.notifications-header {
+  margin-bottom: 20px;
+}
+
+.notifications-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.notifications-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.notification-item {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.notification-item.unread {
+  border-left: 4px solid #3b82f6;
+}
+
+.notification-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.notification-content p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.notification-time {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.mark-read-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.no-notifications {
+  text-align: center;
+  padding: 40px 20px;
+  color: #64748b;
+}
+
+@media (max-width: 480px) {
+  .notifications-content {
+    padding: 12px;
+  }
+
+  .notification-item {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .notification-content h3 {
+    font-size: 15px;
+  }
+
+  .notification-content p {
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+
+  .notification-time {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "hosting": {
+    "public": "build",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/api/getUSCISNewsPPLX",
+        "function": "getUSCISNewsPPLX"
+      },
+      {
+        "source": "/api/generateNewsWhyItMatters",
+        "function": "generateNewsWhyItMatters"
+      },
+      {
+        "source": "/api/processDocument",
+        "function": "processDocument"
+      },
+      {
+        "source": "/api/answerImmigrationQuery",
+        "function": "answerImmigrationQuery"
+      },
+      {
+        "source": "/api/getArticleContent",
+        "function": "getArticleContent"
+      },
+      {
+        "source": "/api/fetchNewsNow",
+        "function": "fetchNewsNow"
+      },
+      {
+        "source": "/api/testEmail",
+        "function": "testEmail"
+      },
+      {
+        "source": "/api/triggerRemindersNow",
+        "function": "triggerRemindersNow"
+      },
+      {
+        "source": "/api/refreshUSCISNewsPPLXHTTP",
+        "function": "refreshUSCISNewsPPLXHTTP"
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "functions": {
+    "source": "functions",
+    "runtime": "nodejs20",
+    "timeout": "540s",
+    "memory": "1GB"
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "storage": {
+    "rules": "firebase-storage.rules"
+  }
+}

@@ -1,0 +1,122 @@
+2025-12-30T10:09:50.152091718Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:50.152755198Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:50.250995098Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:50.271949Z I generateNewsWhyItMatters: {"hasContent":true,"visaType":"F-1 (Student)","hasSummary":true,"message":"Received request for whyitmatters","title":"Kansas Mayor Faces Voter Fraud Charges Following USCIS Assistance"}
+2025-12-30T10:09:50.277650Z I generateNewsWhyItMatters: {"hasSummary":true,"visaType":"F-1 (Student)","hasContent":true,"title":"With Improved Conditions, DHS Ends TPS for Honduras","message":"Received request for whyitmatters"}
+2025-12-30T10:09:50.374873123Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:50.426977Z I generateNewsWhyItMatters: {"hasContent":true,"title":"USCIS Continues to Put the Safety of Americans First by Reestablishing Screening and Vetting Standards","hasSummary":true,"visaType":"F-1 (Student)","message":"Received request for whyitmatters"}
+2025-12-30T10:09:50.457458Z I generateNewsWhyItMatters: {"title":"Joseph B. Edlow Begins Service as Director of U.S. Citizenship and Immigration Services","hasSummary":true,"message":"Received request for whyitmatters","visaType":"F-1 (Student)","hasContent":true}
+2025-12-30T10:09:50.752873847Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:50.757020547Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:50.792864269Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:50.868368846Z D generateNewsWhyItMatters: Function execution took 115 ms, finished with status code: 204
+2025-12-30T10:09:50.893359288Z D generateNewsWhyItMatters: Function execution took 136 ms, finished with status code: 204
+2025-12-30T10:09:50.920161737Z D generateNewsWhyItMatters: Function execution took 127 ms, finished with status code: 204
+2025-12-30T10:09:51.195167085Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:51.228184818Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:51.363842Z I generateNewsWhyItMatters: {"message":"Received request for whyitmatters","title":"USCIS Updating Policy to Protect Women???s Sports","visaType":"F-1 (Student)","hasSummary":true,"hasContent":true}
+2025-12-30T10:09:51.488844Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:51.491459Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","hasContent":true,"hasSummary":true,"message":"Received request for whyitmatters","title":"Joseph B. Edlow Begins Service as Director of U.S. Citizenship and Immigration Services"}
+2025-12-30T10:09:51.493129258Z D generateNewsWhyItMatters: Function execution took 2514 ms, finished with status code: 200
+2025-12-30T10:09:51.493327244Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:51.499281Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","hasContent":true,"hasSummary":true,"title":"USCIS to Consider Anti-Americanism in Immigrant Benefit Requests","message":"Received request for whyitmatters"}
+2025-12-30T10:09:51.573372Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:51.574804711Z D generateNewsWhyItMatters: Function execution took 1960 ms, finished with status code: 200
+2025-12-30T10:09:51.575097091Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:51.579067Z I generateNewsWhyItMatters: {"hasSummary":true,"title":"USCIS Report Uncovers Significant Abuses in the Special Immigrant Juvenile Program","visaType":"F-1 (Student)","hasContent":true,"message":"Received request for whyitmatters"}
+2025-12-30T10:09:51.875672Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:51.876219Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:51.877757819Z D generateNewsWhyItMatters: Function execution took 2249 ms, finished with status code: 200
+2025-12-30T10:09:51.877996828Z D generateNewsWhyItMatters: Function execution took 2188 ms, finished with status code: 200
+2025-12-30T10:09:51.968005Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:51.970379198Z D generateNewsWhyItMatters: Function execution took 2284 ms, finished with status code: 200
+2025-12-30T10:09:51.980139Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:51.982517379Z D generateNewsWhyItMatters: Function execution took 2336 ms, finished with status code: 200
+2025-12-30T10:09:51.985632Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:51.989753015Z D generateNewsWhyItMatters: Function execution took 2312 ms, finished with status code: 200
+2025-12-30T10:09:52.030510Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:52.033644510Z D generateNewsWhyItMatters: Function execution took 2408 ms, finished with status code: 200
+2025-12-30T10:09:52.112446Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:52.114312370Z D generateNewsWhyItMatters: Function execution took 2408 ms, finished with status code: 200
+2025-12-30T10:09:52.218591Z E generateNewsWhyItMatters: {"details":{"error":{"message":"Request rate limit exceeded, please try again later.","code":429,"type":"request_rate_limit_exceeded"}},"message":"Error: Perplexity API error:\n    at entryFromArgs (/workspace/node_modules/firebase-functions/lib/logger/index.js:130:19)\n    at Object.error (/workspace/node_modules/firebase-functions/lib/logger/index.js:116:11)\n    at /workspace/index.js:369:26\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","status":429}
+2025-12-30T10:09:52.221021664Z D generateNewsWhyItMatters: Function execution took 1025 ms, finished with status code: 429
+2025-12-30T10:09:52.233944Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:52.240696008Z D generateNewsWhyItMatters: Function execution took 3276 ms, finished with status code: 200
+2025-12-30T10:09:52.240887005Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:52.267384Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:52.269378676Z D generateNewsWhyItMatters: Function execution took 2194 ms, finished with status code: 200
+2025-12-30T10:09:52.332624Z I generateNewsWhyItMatters: {"message":"Received request for whyitmatters","hasContent":true,"title":"Colombian National Pleads Guilty to Orchestrating Scheme to Submit Fraudulent Asylum Applications","hasSummary":true,"visaType":"F-1 (Student)"}
+2025-12-30T10:09:52.411305Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:52.412728166Z D generateNewsWhyItMatters: Function execution took 2259 ms, finished with status code: 200
+2025-12-30T10:09:52.421296Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:52.423333912Z D generateNewsWhyItMatters: Function execution took 2439 ms, finished with status code: 200
+2025-12-30T10:09:52.479702Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:52.481654713Z D generateNewsWhyItMatters: Function execution took 2329 ms, finished with status code: 200
+2025-12-30T10:09:52.493120Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:52.495235020Z D generateNewsWhyItMatters: Function execution took 2844 ms, finished with status code: 200
+2025-12-30T10:09:52.553921Z E generateNewsWhyItMatters: {"status":429,"message":"Error: Perplexity API error:\n    at entryFromArgs (/workspace/node_modules/firebase-functions/lib/logger/index.js:130:19)\n    at Object.error (/workspace/node_modules/firebase-functions/lib/logger/index.js:116:11)\n    at /workspace/index.js:369:26\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","details":{"error":{"message":"Request rate limit exceeded, please try again later.","code":429,"type":"request_rate_limit_exceeded"}}}
+2025-12-30T10:09:52.555384031Z D generateNewsWhyItMatters: Function execution took 314 ms, finished with status code: 429
+2025-12-30T10:09:52.730446Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:52.738445820Z D generateNewsWhyItMatters: Function execution took 3761 ms, finished with status code: 200
+2025-12-30T10:09:52.759869Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:52.762077350Z D generateNewsWhyItMatters: Function execution took 3079 ms, finished with status code: 200
+2025-12-30T10:09:52.792996Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:52.795203533Z D generateNewsWhyItMatters: Function execution took 2733 ms, finished with status code: 200
+2025-12-30T10:09:52.860701Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:52.862684501Z D generateNewsWhyItMatters: Function execution took 2487 ms, finished with status code: 200
+2025-12-30T10:09:52.870553Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:52.872570059Z D generateNewsWhyItMatters: Function execution took 3214 ms, finished with status code: 200
+2025-12-30T10:09:53.259126Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:53.261213542Z D generateNewsWhyItMatters: Function execution took 3010 ms, finished with status code: 200
+2025-12-30T10:09:53.274520Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:09:53.275890920Z D generateNewsWhyItMatters: Function execution took 1700 ms, finished with status code: 200
+2025-12-30T10:09:53.571687Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:53.574925626Z D generateNewsWhyItMatters: Function execution took 2346 ms, finished with status code: 200
+2025-12-30T10:09:53.693087Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:53.695443972Z D generateNewsWhyItMatters: Function execution took 4037 ms, finished with status code: 200
+2025-12-30T10:09:54.765475Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:54.766683642Z D generateNewsWhyItMatters: Function execution took 3273 ms, finished with status code: 200
+2025-12-30T10:09:57.144516060Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:57.150060134Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:09:57.155317Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","hasSummary":true,"title":"Twelve People Charged for Their Roles in International Alien Smuggling, Asylum Fraud, and Money Laundering Conspiracies","message":"Received request for whyitmatters","hasContent":true}
+2025-12-30T10:09:57.346248Z I generateNewsWhyItMatters: {"title":"Tibetan Man Sentenced to 27 Months in Prison for Filing Fraudulent Asylum Claims for Profit","message":"Received request for whyitmatters","visaType":"F-1 (Student)","hasContent":true,"hasSummary":true}
+2025-12-30T10:09:58.968760Z I generateNewsWhyItMatters: {"message":"Why it matters message generated successfully","visaType":"F-1 (Student)"}
+2025-12-30T10:09:58.970103267Z D generateNewsWhyItMatters: Function execution took 1820 ms, finished with status code: 200
+2025-12-30T10:10:00.340952Z I generateNewsWhyItMatters: {"visaType":"F-1 (Student)","message":"Why it matters message generated successfully"}
+2025-12-30T10:10:00.342259733Z D generateNewsWhyItMatters: Function execution took 3197 ms, finished with status code: 200
+2025-12-30T10:10:51.967410Z N generateNewsWhyItMatters: {"@type":"type.googleapis.com/google.cloud.audit.AuditLog","authenticationInfo":{"principalEmail":"yashuyashwanth9346@gmail.com","principalSubject":"user:yashuyashwanth9346@gmail.com","oauthInfo":{"oauthClientId":"563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com"}},"requestMetadata":{"callerIp":"2409:4091:8018:6206:9d38:9521:fee7:6744","callerSuppliedUserAgent":"FirebaseCLI/15.1.0,gzip(gfe),gzip(gfe)","requestAttributes":{"time":"2025-12-30T10:10:52.484108Z","auth":{}},"destinationAttributes":{}},"serviceName":"cloudfunctions.googleapis.com","methodName":"google.cloud.functions.v1.CloudFunctionsService.UpdateFunction","authorizationInfo":[{"resource":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters","permission":"cloudfunctions.functions.update","granted":true,"resourceAttributes":{},"permissionType":"ADMIN_WRITE"}],"resourceName":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters","request":{"@type":"type.googleapis.com/google.cloud.functions.v1.UpdateFunctionRequest","updateMask":"name,sourceUploadUrl,entryPoint,runtime,dockerRegistry,labels,httpsTrigger.securityLevel,minInstances,maxInstances,ingressSettings,environmentVariables,serviceAccountEmail,availableMemoryMb,timeout,vpcConnector,vpcConnectorEgressSettings,sourceToken,buildEnvironmentVariables","function":{"httpsTrigger":{"securityLevel":"SECURE_ALWAYS"},"labels":{"deployment-tool":"cli-firebase","firebase-functions-hash":"875ce78da7fc1f646eb395c5efb0e2a2026ebd6a"},"entryPoint":"generateNewsWhyItMatters","sourceUploadUrl":"https://storage.googleapis.com/uploads-288267705685.us-central1.cloudfunctions.appspot.com/d5f75ce9-79f0-4720-9544-a1f23cc97332.zip?GoogleAccessId=service-41844885212@gcf-admin-robot.iam.gserviceaccount.com&Expires=1767091250&Signature=afhCoB33xpCQxGu0F9QOk5Y8T7cCC8VYQ91t1Y5lzQNKjhXfh9jOEmc%2BWNZyJfWrBt7y9UiWXbKAVjN7LLtqAuR%2BVjk1b7iCq6OAJEiN9t6j2sVXEXKm4Qo9q8HFa9GiqBah7JBbMn2vGnarh5K4w36WLe77dC0NcNQU77JHUFH2BFGhU6FCmoqgEzGQBvaWtJbu2A0gQPjlMMS8eAooFGG%2Ba8LFvbDDNTB6sYbvC3Prufg%2FyvIw0j3%2B0vUMcyn3mwYkMVkmrUV95CiheQygokZEO2KxrtM3xc2nZ%2Bbd2xLwvFl6hJKKifnDCytDczK0aAQWaB5Fg%2FqRL7AiZRbAGA%3D%3D","runtime":"nodejs22","dockerRegistry":"ARTIFACT_REGISTRY","name":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters"}},"resourceLocation":{"currentLocations":["us-central1"]}}
+2025-12-30T10:12:04.874305Z N generateNewsWhyItMatters: {"@type":"type.googleapis.com/google.cloud.audit.AuditLog","status":{},"authenticationInfo":{},"serviceName":"cloudfunctions.googleapis.com","methodName":"google.cloud.functions.v1.CloudFunctionsService.UpdateFunction","resourceName":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters"}
+2025-12-30T10:12:27.852390770Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:12:28.026037016Z D generateNewsWhyItMatters: Function execution took 173 ms, finished with status code: 200
+2025-12-30T10:13:15.965291Z N generateNewsWhyItMatters: {"@type":"type.googleapis.com/google.cloud.audit.AuditLog","authenticationInfo":{"principalEmail":"yashuyashwanth9346@gmail.com","principalSubject":"user:yashuyashwanth9346@gmail.com","oauthInfo":{"oauthClientId":"563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com"}},"requestMetadata":{"callerIp":"2409:4091:8018:6206:9d38:9521:fee7:6744","callerSuppliedUserAgent":"FirebaseCLI/15.1.0,gzip(gfe),gzip(gfe)","requestAttributes":{"time":"2025-12-30T10:13:16.466254Z","auth":{}},"destinationAttributes":{}},"serviceName":"cloudfunctions.googleapis.com","methodName":"google.cloud.functions.v1.CloudFunctionsService.UpdateFunction","authorizationInfo":[{"resource":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters","permission":"cloudfunctions.functions.update","granted":true,"resourceAttributes":{},"permissionType":"ADMIN_WRITE"}],"resourceName":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters","request":{"updateMask":"name,sourceUploadUrl,entryPoint,runtime,dockerRegistry,labels,httpsTrigger.securityLevel,minInstances,maxInstances,ingressSettings,environmentVariables,serviceAccountEmail,availableMemoryMb,timeout,vpcConnector,vpcConnectorEgressSettings,sourceToken,buildEnvironmentVariables","function":{"httpsTrigger":{"securityLevel":"SECURE_ALWAYS"},"dockerRegistry":"ARTIFACT_REGISTRY","labels":{"deployment-tool":"cli-firebase","firebase-functions-hash":"767c8b5c48aecb31eec966ace89223d23ea83cb8"},"name":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters","runtime":"nodejs22","sourceUploadUrl":"https://storage.googleapis.com/uploads-288267705685.us-central1.cloudfunctions.appspot.com/637c7d94-9662-4578-a3a3-acfb1df7f4ec.zip?GoogleAccessId=service-41844885212@gcf-admin-robot.iam.gserviceaccount.com&Expires=1767091394&Signature=WCcj1W5hoWdX1u%2FtQ5V1lSPGqx7DWGOZr%2FzgN9WCuFnQoxMzv1Y9JKREJklZtbHcQVCt2N9RZJ7T4umwAac4wIAx9j8mU9giPMSs8gln851swj%2F5UKr5dgktybPGP9I4j0735mr5S3gC%2B%2BEBGbPaB0C7KdHVpIk3rDQ7UQxBl86aDTNctOOBFyiJfKkZcnJVpYzoN8y8ns4LNtcY13sEth698COSa%2FrrB6mGSMT5NCFkbIVEw4%2FsrZQK4ygfuEtfnaVlJdKZ0E3%2F4G6AftM7nj4CtS14YjB136QxWyaOCfKu4naFz004f7mDc9uHACLZPDIaxNQ6D0oJJaOhZwB%2Fgg%3D%3D","entryPoint":"generateNewsWhyItMatters"},"@type":"type.googleapis.com/google.cloud.functions.v1.UpdateFunctionRequest"},"resourceLocation":{"currentLocations":["us-central1"]}}
+2025-12-30T10:16:14.125083Z N generateNewsWhyItMatters: {"@type":"type.googleapis.com/google.cloud.audit.AuditLog","status":{},"authenticationInfo":{},"serviceName":"cloudfunctions.googleapis.com","methodName":"google.cloud.functions.v1.CloudFunctionsService.UpdateFunction","resourceName":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters"}
+2025-12-30T10:17:01.468812058Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:17:01.518235274Z D generateNewsWhyItMatters: Function execution took 49 ms, finished with status code: 400
+2025-12-30T10:17:02.585009Z E generateNewsWhyItMatters: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (/layers/google.nodejs.functions-framework/functions-framework/node_modules/body-parser/lib/types/json.js:92:19)
+    at /layers/google.nodejs.functions-framework/functions-framework/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (/layers/google.nodejs.functions-framework/functions-framework/node_modules/raw-body/index.js:238:16)
+    at done (/layers/google.nodejs.functions-framework/functions-framework/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/layers/google.nodejs.functions-framework/functions-framework/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at IncomingMessage.emit (node:domain:489:12)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2025-12-30T10:18:15.700009Z N generateNewsWhyItMatters: {"@type":"type.googleapis.com/google.cloud.audit.AuditLog","authenticationInfo":{"principalEmail":"yashuyashwanth9346@gmail.com","principalSubject":"user:yashuyashwanth9346@gmail.com","oauthInfo":{"oauthClientId":"563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com"}},"requestMetadata":{"callerIp":"2409:4091:8018:6206:9d38:9521:fee7:6744","callerSuppliedUserAgent":"FirebaseCLI/15.1.0,gzip(gfe),gzip(gfe)","requestAttributes":{"time":"2025-12-30T10:18:16.273287Z","auth":{}},"destinationAttributes":{}},"serviceName":"cloudfunctions.googleapis.com","methodName":"google.cloud.functions.v1.CloudFunctionsService.UpdateFunction","authorizationInfo":[{"resource":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters","permission":"cloudfunctions.functions.update","granted":true,"resourceAttributes":{},"permissionType":"ADMIN_WRITE"}],"resourceName":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters","request":{"function":{"entryPoint":"generateNewsWhyItMatters","name":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters","sourceUploadUrl":"https://storage.googleapis.com/uploads-288267705685.us-central1.cloudfunctions.appspot.com/936613bd-3d70-446d-894b-d1127e0fcf2d.zip?GoogleAccessId=service-41844885212@gcf-admin-robot.iam.gserviceaccount.com&Expires=1767091694&Signature=FmG%2B%2FpUl6l7wFNeoz2YlrPSeXbumrXtCGNCvvOXiikkzDJIPeDhdFrQgEM7inKoKSLaLeFQoc2NypO%2F%2BSlKet3ZcOlsWtGKu4xyNpDSYevkNdSEYz1okGs0qUeG%2BhEko3wCUKN8bV%2BxHoZeorW1SE6BGMRiXfhlEyQgnEU0p7MlPZzTbicz2aOHc8A6csg%2FwlwHipiWfCk46%2BmBEs0DBtjG3FDWQkS9W8B7t1VmRgHe4E5kqosKP2fCR%2B2QTnm3nso2s1z01gRGf6fkF71DqWvaaLOCz6wf2zqESgV%2BtAxtS3e8bKCsHmn24bFjx72cRSnkYIFcrqEy0A%2FoiaJBbsA%3D%3D","labels":{"firebase-functions-hash":"0d8a4301676c774e294347136101de5b44e4ba1b","deployment-tool":"cli-firebase"},"httpsTrigger":{"securityLevel":"SECURE_ALWAYS"},"runtime":"nodejs22","dockerRegistry":"ARTIFACT_REGISTRY"},"updateMask":"name,sourceUploadUrl,entryPoint,runtime,dockerRegistry,labels,httpsTrigger.securityLevel,minInstances,maxInstances,ingressSettings,environmentVariables,serviceAccountEmail,availableMemoryMb,timeout,vpcConnector,vpcConnectorEgressSettings,sourceToken,buildEnvironmentVariables","@type":"type.googleapis.com/google.cloud.functions.v1.UpdateFunctionRequest"},"resourceLocation":{"currentLocations":["us-central1"]}}
+2025-12-30T10:19:23.824713Z N generateNewsWhyItMatters: {"@type":"type.googleapis.com/google.cloud.audit.AuditLog","status":{},"authenticationInfo":{},"serviceName":"cloudfunctions.googleapis.com","methodName":"google.cloud.functions.v1.CloudFunctionsService.UpdateFunction","resourceName":"projects/voyloo-190a9/locations/us-central1/functions/generateNewsWhyItMatters"}
+2025-12-30T10:19:54.769086325Z D generateNewsWhyItMatters: Function execution started
+2025-12-30T10:19:54.931030399Z D generateNewsWhyItMatters: Function execution took 161 ms, finished with status code: 400
+2025-12-30T10:19:56.018360Z E generateNewsWhyItMatters: SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+    at JSON.parse (<anonymous>)
+    at parse (/layers/google.nodejs.functions-framework/functions-framework/node_modules/body-parser/lib/types/json.js:92:19)
+    at /layers/google.nodejs.functions-framework/functions-framework/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (/layers/google.nodejs.functions-framework/functions-framework/node_modules/raw-body/index.js:238:16)
+    at done (/layers/google.nodejs.functions-framework/functions-framework/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/layers/google.nodejs.functions-framework/functions-framework/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:519:28)
+    at IncomingMessage.emit (node:domain:489:12)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)

@@ -1,0 +1,437 @@
+/* src/pages/Advisors.css */
+
+.advisors-modal-page {
+	min-height: 100vh;
+	background: linear-gradient(180deg, #f8f9fe 0%, #fef9fd 100%);
+}
+
+.advisors-modal-wrap {
+	max-width: 1200px;
+	margin: 24px auto;
+	padding: 0 24px 60px;
+}
+
+.coming-soon-container {
+	background: white;
+	border-radius: 20px;
+	overflow: hidden;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+	position: relative;
+	padding: 60px 24px;
+	text-align: center;
+	min-height: 400px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.coming-soon-content {
+	max-width: 500px;
+	margin: 0 auto;
+}
+
+.coming-soon-icon {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin-bottom: 24px;
+	color: #6366f1;
+}
+
+.hammer-pulse {
+	animation: pulse-ring 2s infinite;
+}
+
+.sparkle-float {
+	position: absolute;
+	top: -10px;
+	right: -10px;
+	color: #f59e0b;
+	animation: float 3s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+	0% { transform: scale(1); opacity: 1; }
+	50% { transform: scale(1.1); opacity: 0.8; }
+	100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes float {
+	0% { translate: 0 0; }
+	50% { translate: 0 -10px; }
+	100% { translate: 0 0; }
+}
+
+.coming-soon-content h1 {
+	font-size: 32px;
+	color: #1e293b;
+	margin-bottom: 12px;
+}
+
+.coming-soon-content p {
+	color: #64748b;
+	font-size: 16px;
+	line-height: 1.6;
+}
+
+.coming-soon-details {
+	margin: 32px 0;
+	background: #f8fafc;
+	padding: 24px;
+	border-radius: 16px;
+	text-align: left;
+}
+
+.coming-soon-details p {
+	font-weight: 600;
+	color: #1e293b;
+	margin-bottom: 12px;
+}
+
+.coming-soon-details ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.coming-soon-details li {
+	padding: 8px 0;
+	color: #475569;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.coming-soon-details li::before {
+	content: "✨";
+	font-size: 14px;
+}
+
+.notify-tag {
+	display: inline-block;
+	background: #eef2ff;
+	color: #6366f1;
+	padding: 8px 16px;
+	border-radius: 999px;
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.advisors-page {
+	padding: 60px 24px;
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+
+.advisors-modal {
+	background: white;
+	border-radius: 20px;
+	overflow: hidden;
+	box-shadow: 0 30px 80px rgba(15, 23, 42, 0.25);
+	position: relative
+}
+
+.modal-close {
+	position: absolute;
+	right: 18px;
+	top: 12px;
+	width: 36px;
+	height: 36px;
+	border-radius: 50%;
+	border: none;
+	background: rgba(255, 255, 255, 0.18);
+	color: white;
+	font-size: 20px;
+	cursor: pointer
+}
+
+.modal-top {
+	background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+	color: white;
+	padding: 18px 28px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+}
+
+.modal-top h1 {
+	margin: 0 0 6px;
+	font-size: 22px;
+	line-height: 1.1;
+}
+
+.modal-top p {
+	margin: 0 0 10px;
+	opacity: 0.95;
+	font-size: 13px;
+}
+
+
+.billing-toggle {
+	display: inline-flex;
+	gap: 10px;
+	background: rgba(255, 255, 255, 0.08);
+	padding: 6px;
+	border-radius: 999px;
+	align-items: center;
+	justify-content: center;
+}
+
+.toggle-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	background: transparent;
+	border: none;
+	color: white;
+	padding: 6px 12px;
+	border-radius: 16px;
+	cursor: pointer;
+	white-space: nowrap;
+	min-width: 72px;
+	position: relative;
+	z-index: 1;
+}
+
+.toggle-btn.active {
+	background: rgba(255, 255, 255, 0.18);
+	z-index: 2;
+}
+
+.toggle-btn .save {
+	background: #10b981;
+	color: white;
+	padding: 3px 6px;
+	border-radius: 10px;
+	margin-left: 6px;
+	font-size: 11px;
+	line-height: 1;
+	display: inline-block;
+}
+
+.modal-body {
+	padding: 28px 36px 40px
+}
+
+.plans-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 12px;
+}
+
+.plan-card {
+ 	background: #fff;
+ 	border-radius: 10px;
+ 	border: 1px solid #f1f5f9;
+ 	padding: 14px;
+ 	text-align: center;
+ 	box-shadow: 0 6px 18px rgba(99, 102, 241, 0.04);
+ 	display: flex;
+ 	flex-direction: column;
+ 	align-items: center;
+ 	justify-content: flex-start;
+ 	gap: 8px;
+}
+
+.plan-card.popular {
+	border-color: #f6e7c6;
+	box-shadow: 0 20px 40px rgba(246, 164, 38, 0.06)
+}
+
+.popular-badge {
+	background: #f59e0b;
+	color: white;
+	display: inline-block;
+	padding: 6px 12px;
+	border-radius: 12px;
+	position: relative;
+	top: -18px
+}
+
+.plan-icon {
+ 	width: 44px;
+ 	height: 44px;
+ 	margin: 0 auto 8px;
+ 	border-radius: 10px;
+ 	display: flex;
+ 	align-items: center;
+ 	justify-content: center;
+ 	background: linear-gradient(135deg, #8b5cf6, #ec4899);
+ 	color: white;
+ 	font-size: 18px;
+}
+
+.plan-card h3 {
+ 	margin: 4px 0;
+ 	font-size: 16px;
+}
+
+.plan-sub {
+	color: #64748b;
+	margin-bottom: 6px;
+	font-size: 12px;
+}
+
+.plan-price {
+	font-size: 20px;
+	font-weight: 700;
+	margin-bottom: 6px;
+}
+
+.plan-cta {
+	margin: 8px auto 12px;
+	padding: 8px 14px;
+	border-radius: 10px;
+	min-width: 48%;
+	cursor: pointer;
+}
+
+.plan-cta.primary {
+	background: linear-gradient(90deg, #fb923c, #f97316);
+	color: white;
+	border: none
+}
+
+.plan-cta.outline {
+	background: linear-gradient(90deg, #8b5cf6, #ec4899);
+	color: white;
+	border: none
+}
+
+.plan-cta.disabled {
+	background: #f1f5f9;
+	color: #9ca3af;
+	border: none
+}
+
+.plan-features {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	text-align: left;
+	width: 100%;
+}
+
+.plan-features li {
+	padding: 6px 0;
+	border-bottom: 1px solid #f6f7fb;
+	color: #374151;
+	font-size: 13px;
+}
+
+.modal-footer {
+	margin-top: 22px
+}
+
+.guarantees {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 18px;
+	border-top: 1px solid #f1f5f9
+}
+
+.guarantees div {
+	text-align: center
+}
+
+.guarantees span {
+	display: block;
+	color: #64748b;
+	margin-top: 6px
+}
+
+.faq {
+	background: #f8f5ff;
+	padding: 18px;
+	border-radius: 12px;
+	margin-top: 18px
+}
+
+.faq h4 {
+	margin-top: 0
+}
+
+.floating-ai-btn {
+	position: fixed;
+	right: 32px;
+	bottom: 40px;
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	background: linear-gradient(135deg, #6366f1, #8b5cf6);
+	color: white;
+	border: none;
+	box-shadow: 0 8px 24px rgba(99, 102, 241, 0.35);
+	cursor: pointer
+}
+
+@media (max-width: 900px) {
+	.plans-grid {
+		grid-template-columns: 1fr
+	}
+
+	.modal-top {
+		padding: 24px
+	}
+
+	.modal-body {
+		padding: 20px
+	}
+}
+
+@media (max-width: 768px) {
+	.guarantees {
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 20px;
+	}
+
+	.guarantees div {
+		flex: 1 1 120px;
+	}
+}
+
+/* Modal overlay when rendered from Dashboard */
+.advisors-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(0,0,0,0.45);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 1100;
+	padding: 24px;
+}
+
+.advisors-overlay-inner {
+	width: 100%;
+	max-width: 880px;
+}
+
+/* When rendered as an overlay from Dashboard, constrain overall modal size
+	 and allow internal scrolling for long content. */
+.advisors-overlay .advisors-modal-wrap {
+	max-width: 880px;
+	margin: 0;
+	padding: 0;
+}
+
+.advisors-overlay .advisors-modal {
+	border-radius: 12px;
+	max-height: 90vh;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+
+.advisors-overlay .advisors-modal .modal-body {
+	overflow-y: auto;
+	max-height: calc(90vh - 160px); /* increased overall modal height */
+	padding: 14px 18px 20px;
+}
